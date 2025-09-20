@@ -1,0 +1,47 @@
+{
+  "vocalizations": {
+    "male": {
+      "high": {
+        "level1": ["file1.mp3", "file2.mp3"],
+        "level2": ["file3.mp3", "file4.mp3"],
+        "level3": ["file5.mp3", "file6.mp3"]
+      },
+      "low": {
+        "level1": ["file7.mp3", "file8.mp3"],
+        "level2": ["file9.mp3", "file10.mp3"],
+        "level3": ["file11.mp3", "file12.mp3"]
+      }
+    },
+    "female": {
+      "high": {
+        "level1": ["file13.mp3", "file14.mp3"],
+        "level2": ["file15.mp3", "file16.mp3"],
+        "level3": ["file17.mp3", "file18.mp3"]
+      },
+      "low": {
+        "level1": ["file19.mp3", "file20.mp3"],
+        "level2": ["file21.mp3", "file22.mp3"],
+        "level3": ["file23.mp3", "file24.mp3"]
+      }
+    }
+  },
+  "videoLessons": {
+    "level1": ["lesson1.mp4", "lesson2.mp4"],
+    "level2": ["lesson3.mp4", "lesson4.mp4"],
+    "level3": ["lesson5.mp4", "lesson6.mp4"]
+  },
+  "songs": [
+    {
+      "title": "Название песни",
+      "chords": "chords.pdf",
+      "backing_track": "backing.mp3",
+      "demo": "demo.mp3"
+    }
+  ]
+}
+
+
+
+
+
+
